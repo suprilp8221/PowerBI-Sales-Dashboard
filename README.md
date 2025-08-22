@@ -32,9 +32,3 @@ It provides insights into sales trends, customer behavior, and product performan
 1. Download the `.pbix` file.  
 2. Open in **Power BI Desktop**.  
 3. Use filters to explore sales by region, category, and customer segment.  
-
-## 🔹 Live Dashboard (Optional)
-👉 If you published on Power BI Service, add your **Publish to Web link here**.
-
----
-✨ Created with **Power BI** | Dataset: Store Sales (CSV)
